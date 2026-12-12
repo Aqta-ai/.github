@@ -24,7 +24,7 @@ The first run prints `valid  BLOCKED`. After the edit it prints `invalid  signat
 
 - [**attestation-spec**](https://github.com/Aqta-ai/attestation-spec): verify a decision. The open record formats, with verifiers in Python and TypeScript. The draft post-quantum profile can verify an ML-DSA companion signature alongside Ed25519.
 - [**paybound**](https://github.com/Aqta-ai/paybound): try an agent payment on BNB Chain testnet. The approved payment goes through once; a changed recipient is refused. [Try to break it](https://paybound.aqta.ai) · `npm install paybound`
-- [**seal-log-witness**](https://github.com/Aqta-ai/seal-log-witness): inspect the public log. Signed log heads and the consistency proofs between them, recorded by a scheduled witness outside Aqta's infrastructure.
+- [**seal-log-witness**](https://github.com/Aqta-ai/seal-log-witness): lets anyone check that Seal's public log grew consistently between signed log heads. Aqta runs the witness, and Sigstore's public Rekor log timestamps each new head it records.
 
 ## Other Aqta projects
 
