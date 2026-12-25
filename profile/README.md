@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="ron-wave.png" width="150" alt="Rón, the Seal mascot, waving">
-
-**Security for AI agents that act.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="aqta-profile-dark.png">
+  <img src="aqta-profile-light.png" width="100%" alt="Aqta. Security for AI agents that act. Rón, the Seal mascot, sits beside the name.">
+</picture>
 
 Aqta builds Seal. For payments routed through Seal, the gateway checks the agent's request against what a person approved. It signs the decision either way, so a reviewer can check the record offline.
 
